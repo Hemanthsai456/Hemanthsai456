@@ -19,81 +19,96 @@
 
 ## About
 
-- 🎓 B.E. **Artificial Intelligence & Data Science**, Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad — **8.80/10 CGPA**
-- 💼 Selected for the **Evernorth (Cigna) AI/ML Industry Training Program (2026)** — deep learning, GenAI, NLP, and healthcare analytics
+- 🎓 B.E. **Artificial Intelligence & Data Science**, Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad. **CGPA 8.80/10**
+- 💼 Selected for the **Evernorth (Cigna) AI/ML Industry Training Program (2026)**, covering deep learning, GenAI, NLP, and healthcare analytics
 - 📊 I turn **raw data → reliable analytical systems → actionable business decisions**
-- 🟢 **Open to internships** in Data Engineering, Data Analytics, BI, and Machine Learning
+- 🟢 **Open to internships** in Data Engineering, Data Analytics, Business Intelligence, and Machine Learning
+
+**Quick links:** [Portfolio](https://hemanth-sai.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hemanthsai456/) · [LeetCode](https://leetcode.com/u/hemanthsai456/) · [Email](mailto:hemanthsai.ch456@gmail.com)
 
 ---
 
-## ⭐ Flagship Systems
+## ⭐ Flagship Projects
 
-### 🏥 [Healthcare Analytics & Business Intelligence System](https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform)
-*A dimensional data warehouse and BI platform on PostgreSQL 18, turning 7 years of NYS hospital discharge data into decision-ready analytics.*
+### 🏥 Healthcare Analytics & Business Intelligence System
 
-`RAW DATA → STAGING → ETL + VALIDATION → STAR SCHEMA → SQL ANALYTICS → POWER BI`
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform) [![Case Study](https://img.shields.io/badge/Case_Study-2C81F5?style=flat-square)](https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform/tree/main/DOCS)
+
+*A dimensional data warehouse and BI platform on PostgreSQL 18 that turns 7 years of NYS hospital discharge data into decision-ready analytics.*
+
+```
+RAW DATA → STAGING → ETL + VALIDATION → STAR SCHEMA → SQL ANALYTICS → POWER BI
+```
 
 **Warehouse design**
-- Star schema with **8 dimension tables and 1 fact table**; fact grain is one inpatient discharge event
+- Star schema with **8 dimension tables and 1 fact table**. The fact grain is one inpatient discharge event.
 - Reusable multi-year **ETL pipeline** with surrogate keys, audit logging, and post-load validation
-- **11 analytics views + 6 materialized views**, tuned with indexing and `EXPLAIN ANALYZE`
-
-**Scale & output**
+- **11 analytics views and 6 materialized views**, tuned with indexing and `EXPLAIN ANALYZE`
 
 | Records | Years | Schema | Views | Dashboard |
 |:---:|:---:|:---:|:---:|:---:|
-| 16.3M+ | 7 | 8 dims + 1 fact | 11 + 6 mat. | 8-page Power BI |
+| 16.3M+ | 7 | 8 dims + 1 fact | 11 + 6 materialized | 8-page Power BI |
 
 `PostgreSQL` `SQL` `ETL` `Star Schema` `Power BI` `DAX`
 
-[Repository](https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform) · [Case Study](https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform/tree/main/DOCS)
-
 <br/>
 
-### 📦 [Medical Inventory Forecasting & Decision Support System](https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System)
+### 📦 Medical Inventory Forecasting & Decision Support System
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System) [![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://hemanthsai-medical-inventory-decision-support.streamlit.app/)
+
 *An end-to-end ML system that forecasts demand and turns predictions into procurement decisions.*
 
-`DATA → PREPROCESSING → FEATURE ENGINEERING → 14-MODEL COMPARISON → FORECASTING → EXPLAINABILITY → DECISION SUPPORT`
+```
+DATA → PREPROCESSING → FEATURE ENGINEERING → 14-MODEL COMPARISON → FORECASTING → EXPLAINABILITY → DECISION SUPPORT
+```
 
-**Model performance** — R² **0.7978** · RMSE **9.692** · MAE **4.415**
+| Metric | Score |
+|:---|:---:|
+| R² | **0.7978** |
+| RMSE | **9.692** |
+| MAE | **4.415** |
 
 **Beyond the model**
-- Benchmarked **14 ML and ensemble models**, then tuned the best one
-- **SHAP** explainability for global and local prediction interpretation
+- Benchmarked **14 ML and ensemble models**, then tuned the best performer
+- **SHAP** explainability for both global and per-prediction interpretation
 - **K-Means segmentation** → demand classification → inventory risk → procurement recommendations
-- Deployed as an 8-page **Streamlit** decision-support app
+- Packaged as an 8-page **Streamlit** decision-support app
 
 `Python` `Scikit-learn` `XGBoost` `SHAP` `Streamlit`
 
-[Repository](https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System) · [Live Demo](https://hemanthsai-medical-inventory-decision-support.streamlit.app/) *(free-tier hosting — may take ~30s to wake)*
+*Live demo runs on free-tier hosting, so the first load may take about 30 seconds.*
 
 <br/>
 
-### 🎬 [Multimodal Cold-Start Movie Recommender](https://github.com/Hemanthsai456/Multimodal-Cold-Start-Movie-Recommender)
-*A deep learning recommender that fuses CLIP poster and VGGish trailer-audio embeddings to recommend movies with no rating history.*
+### 🎬 Multimodal Cold-Start Movie Recommender
 
-- Trained on **MovieLens 20M** with **19,232 movies**; compared 5 approaches including Neural Collaborative Filtering
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Hemanthsai456/Multimodal-Cold-Start-Movie-Recommender) [![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://hemanth-cold-start-user-based-movie-recommendation.streamlit.app/)
+
+*A deep learning recommender that fuses CLIP poster embeddings and VGGish trailer-audio embeddings to recommend movies with no rating history.*
+
+- Trained on **MovieLens 20M** (**19,232 movies**), comparing 5 approaches including Neural Collaborative Filtering
 - Multimodal model: MAE **0.6622**, RMSE **0.8523**
-- Cold-start model for **2,107 unseen movies** cut MAE by **19.81%** and RMSE by **21.35%** versus the global-mean baseline
+- Cold-start model for **2,107 unseen movies** cut MAE by **19.81%** and RMSE by **21.35%** against the global-mean baseline
 
 `Python` `TensorFlow` `Keras` `CLIP` `VGGish` `Streamlit`
 
-[Repository](https://github.com/Hemanthsai456/Multimodal-Cold-Start-Movie-Recommender) · [Live Demo](https://hemanth-cold-start-user-based-movie-recommendation.streamlit.app/) *(free-tier hosting — may take ~30s to wake)*
+*Live demo runs on free-tier hosting, so the first load may take about 30 seconds.*
 
 ---
 
-## More Strong Projects
+## 🛠️ More Projects
 
-| Project | What it does | Key Technologies |
+| Project | What it does | Stack |
 |---|---|---|
-| 🚀 [**NIDHI — AI Investor Super App**](https://github.com/Hemanthsai456/NIDHI) · [Live](https://nidhiapp.vercel.app) | Team of 4. Unifies 7 asset classes in one portfolio with health, diversification and liquidity scores, and a Gemini assistant grounded in the user's own holdings | React • TypeScript • FastAPI • PostgreSQL • Firebase • Gemini |
-| 🖥️ [**Data Center Resource Analytics**](https://github.com/Hemanthsai456/Data-Center-Resource-Analytics) | 2.7M-row server telemetry linked to heat load and cooling-water demand with a leakage-free model (R² 0.98) | Python • Scikit-learn • Pandas • Plotly |
-| 🧠 [**Human Decision Intelligence**](https://github.com/Hemanthsai456/Human-Decision-Intelligence) | Explainable modeling of 105K human decisions under risk (70.95% accuracy, 0.79 ROC-AUC) with SHAP and LIME | R • Shiny • XGBoost • SHAP |
-| 📈 [**ProfilePulse** *(Beta)*](https://github.com/Hemanthsai456/ProfilePulse) | Privacy-first visitor badge service for GitHub profile READMEs (the badge on this page). Counts GitHub Camo proxy requests with daily-rotating HMAC visitor keys, no stored IPs or User-Agents, 30-day retention, and rate limiting | Python • FastAPI • PostgreSQL • Docker • pytest |
+| 🚀 [**NIDHI: AI Investor Super App**](https://github.com/Hemanthsai456/NIDHI) · [Live](https://nidhiapp.vercel.app) | Team project (4 members). Unifies 7 asset classes in one portfolio with health, diversification, and liquidity scores, plus a Gemini assistant grounded in the user's own holdings | React · TypeScript · FastAPI · PostgreSQL · Firebase · Gemini |
+| 🖥️ [**Data Center Resource Analytics**](https://github.com/Hemanthsai456/Data-Center-Resource-Analytics) | Analyzes 2.7M rows of server telemetry linked to heat load and cooling-water demand, using a leakage-free model (R² 0.98) | Python · Scikit-learn · Pandas · Plotly |
+| 🧠 [**Human Decision Intelligence**](https://github.com/Hemanthsai456/Human-Decision-Intelligence) | Explainable modeling of 105K human decisions under risk (70.95% accuracy, 0.79 ROC-AUC) with SHAP and LIME | R · Shiny · XGBoost · SHAP |
+| 📈 [**ProfilePulse** *(Beta)*](https://github.com/Hemanthsai456/ProfilePulse) | Privacy-first visitor badge service for GitHub profile READMEs (the badge above). Counts requests through GitHub's Camo proxy using daily-rotating HMAC visitor keys. No IPs or User-Agents are stored, retention is 30 days, and rate limiting is applied | Python · FastAPI · PostgreSQL · Docker · pytest |
 
 ---
 
-## Tech Stack
+## 🧰 Tech Stack
 
 **Programming & Querying**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -130,16 +145,16 @@
 
 ---
 
-## Current Focus
+## 🎯 Current Focus
 
 - 🗄️ **SQL & Data Engineering:** Advanced SQL, PostgreSQL, ETL design, and data modeling
-- 💻 **DSA:** Problem-solving practice on LeetCode
 - 🧠 **ML / DL / AI:** Model evaluation, explainability, and ML system design through the Evernorth training program
-- 📐 **Aptitude & Communication:** Logical reasoning, quantitative aptitude, maths, and clear technical communication
+- 💻 **DSA:** Problem-solving practice on LeetCode
+- 📐 **Aptitude & Communication:** Logical reasoning, quantitative aptitude, and clear technical communication
 
 ---
 
-## GitHub Activity
+## 📈 GitHub Activity
 
 <p align="center">
   <picture>
@@ -150,7 +165,7 @@
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 <p align="center">
   <b>Looking for a Data / ML intern?</b><br/>
